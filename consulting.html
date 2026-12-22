@@ -17,23 +17,61 @@
 <meta name="twitter:title" content="Marketing Consultant and Startup Advisor in Singapore | Amit Kaushik">
 <meta name="twitter:description" content="Singapore-based marketing consultant and startup advisor Amit Kaushik. Digital marketing, SEO and GEO, content, paid media, social media and APAC expansion.">
 <style>
-  :root { --bg:#ffffff; --fg:#1a1d23; --muted:#5a6270; --accent:#0b5cad; --line:#e3e6eb; }
-  @media (prefers-color-scheme: dark) { :root { --bg:#12151a; --fg:#eef0f3; --muted:#a3abb8; --accent:#6db3ff; --line:#2a2f38; } }
+  :root { --bg:#f6f8fb; --card:#ffffff; --fg:#14213d; --muted:#5a6475; --accent:#0b5cad; --accent2:#f28c28; --line:#e2e7ef; --hero1:#0b2a55; --hero2:#0b5cad; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#0f141b; --card:#171e28; --fg:#eef2f7; --muted:#a3adbd; --accent:#6db3ff; --accent2:#ffa64d; --line:#263040; --hero1:#0a1f3f; --hero2:#0d3f7a; } }
   * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; }
   body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
-  main { max-width:680px; margin:0 auto; padding:40px 20px 72px; }
-  nav { margin:0 0 32px; font-size:.95rem; }
-  nav a { margin-right:16px; }
-  h1 { font-size:2rem; line-height:1.2; margin:0 0 6px; }
-  .role { color:var(--muted); margin:0 0 28px; font-size:1.05rem; }
-  h2 { font-size:1.15rem; margin:36px 0 8px; padding-top:20px; border-top:1px solid var(--line); }
-  p { margin:0 0 14px; }
   a { color:var(--accent); }
+  .topbar { background:linear-gradient(120deg,var(--hero1),var(--hero2)); color:#fff; }
+  .topbar .in { max-width:960px; margin:0 auto; padding:14px 20px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px; }
+  .brand { color:#fff; font-weight:700; text-decoration:none; font-size:1.05rem; letter-spacing:.2px; }
+  .brand span { color:var(--accent2); }
+  .topbar nav a { color:#dfe9f7; text-decoration:none; margin-left:18px; font-size:.95rem; }
+  .topbar nav a:hover, .topbar nav a.on { color:#fff; border-bottom:2px solid var(--accent2); }
+  main { max-width:960px; margin:0 auto; padding:36px 20px 64px; }
+  main > * { max-width:760px; }
+  main > .wide { max-width:none; }
+  h1 { font-size:2.1rem; line-height:1.2; margin:0 0 6px; }
+  .role { color:var(--muted); margin:0 0 24px; font-size:1.05rem; }
+  h2 { font-size:1.35rem; margin:44px 0 14px; position:relative; padding-left:14px; }
+  h2::before { content:""; position:absolute; left:0; top:.2em; bottom:.2em; width:4px; border-radius:2px; background:var(--accent2); }
+  h3 { font-size:1.05rem; margin:18px 0 4px; }
+  p { margin:0 0 14px; }
   ul { padding-left:20px; margin:0 0 14px; }
   li { margin-bottom:6px; }
-  footer { margin-top:44px; color:var(--muted); font-size:.9rem; }
-  .cta { display:inline-block; background:var(--accent); color:#fff; padding:10px 20px; border-radius:6px; text-decoration:none; font-weight:600; margin:6px 0 14px; }
-  h3 { font-size:1.02rem; margin:18px 0 4px; }
+  img.photo { width:140px; height:140px; border-radius:50%; object-fit:cover; border:4px solid var(--card); box-shadow:0 4px 18px rgba(11,42,85,.18); margin-bottom:16px; }
+  .cta { display:inline-block; background:var(--accent2); color:#1b1206; padding:12px 24px; border-radius:8px; text-decoration:none; font-weight:700; margin:6px 10px 14px 0; box-shadow:0 3px 10px rgba(242,140,40,.3); }
+  .cta:hover { filter:brightness(1.06); }
+  .cta.ghost { background:transparent; color:#fff; border:2px solid rgba(255,255,255,.7); box-shadow:none; }
+  .hero { background:linear-gradient(120deg,var(--hero1),var(--hero2)); color:#fff; }
+  .hero .in { max-width:960px; margin:0 auto; padding:44px 20px 52px; display:flex; gap:32px; align-items:center; flex-wrap:wrap; }
+  .hero img { width:170px; height:170px; border-radius:50%; object-fit:cover; border:4px solid rgba(255,255,255,.85); }
+  .hero .txt { flex:1; min-width:280px; }
+  .hero h1 { color:#fff; font-size:2.3rem; }
+  .hero .role { color:#cfe0f5; }
+  .hero p { color:#eef4fb; }
+  .stats { display:grid; grid-template-columns:repeat(4,1fr); gap:14px; margin:-30px 0 10px; }
+  .stat { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px; text-align:center; box-shadow:0 6px 18px rgba(11,42,85,.08); }
+  .stat b { display:block; font-size:1.7rem; color:var(--accent); line-height:1.2; }
+  .stat span { font-size:.88rem; color:var(--muted); }
+  .grid { display:grid; grid-template-columns:repeat(2,1fr); gap:16px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:20px; box-shadow:0 2px 10px rgba(11,42,85,.05); }
+  .card h3 { margin:0 0 6px; display:flex; align-items:center; gap:10px; }
+  .ico { width:36px; height:36px; flex:0 0 36px; border-radius:9px; background:rgba(11,92,173,.1); display:inline-flex; align-items:center; justify-content:center; color:var(--accent); }
+  .ico svg { width:20px; height:20px; }
+  .card p { color:var(--muted); font-size:.96rem; }
+  details summary { cursor:pointer; color:var(--accent); font-weight:600; font-size:.95rem; }
+  details ul { margin-top:8px; font-size:.95rem; }
+  .logos { display:flex; flex-wrap:wrap; gap:10px; margin:0 0 18px; }
+  .logos span { background:var(--card); border:1px solid var(--line); border-radius:999px; padding:6px 16px; font-weight:600; font-size:.95rem; }
+  .grid3 { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-bottom:14px; }
+  .steps { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; counter-reset:s; }
+  .steps .card::before { counter-increment:s; content:counter(s); display:inline-flex; width:30px; height:30px; border-radius:50%; background:var(--accent); color:#fff; align-items:center; justify-content:center; font-weight:700; margin-bottom:8px; }
+  .band { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:26px; text-align:center; margin-top:40px; }
+  .faq h3 { margin-top:22px; }
+  footer { border-top:1px solid var(--line); margin-top:48px; padding-top:18px; color:var(--muted); font-size:.9rem; }
+  @media (max-width:720px) { .stats { grid-template-columns:repeat(2,1fr); } .grid, .grid3, .steps { grid-template-columns:1fr; } .topbar nav a { margin:0 14px 0 0; } .hero h1 { font-size:1.9rem; } }
 </style>
 <script type="application/ld+json">
 {
@@ -262,95 +300,126 @@
 </script>
 </head>
 <body>
-<main>
-  <nav><a href="index.html">Home</a><a href="about.html">About</a><a href="writing.html">Writing</a><a href="speaking.html">Speaking</a><a href="consulting.html">Consulting</a></nav>
+<header class="topbar"><div class="in"><a class="brand" href="index.html">Amit <span>Kaushik</span></a><nav><a href="index.html">Home</a><a href="about.html">About</a><a href="writing.html">Writing</a><a href="speaking.html">Speaking</a><a href="consulting.html" class="on">Consulting</a></nav></div></header>
+<section class="hero"><div class="in">
+  <img src="amit-kaushik.jpg" width="170" height="170" alt="Amit Kaushik, marketing consultant and startup advisor in Singapore">
+  <div class="txt">
   <h1>Marketing consulting and startup advisory</h1>
   <p class="role">Amit Kaushik, marketing consultant and startup advisor, Singapore</p>
+  <p><strong>Amit Kaushik is a Singapore-based marketing consultant and startup advisor with more than 15 years in growth and digital marketing.</strong> He helps founders and marketing leaders with digital marketing strategy, SEO and GEO, content strategy, paid media, social media and influencer marketing and expansion across Southeast Asia and Asia Pacific.</p>
+  <a class="cta" href="https://clarity.fm/amitkaushik">Book a call on Clarity</a><a class="cta ghost" href="#services">See services</a>
+  </div>
+</div></section>
+<main>
+  <div class="stats wide">
+    <div class="stat"><b>15+</b><span>years in growth and digital marketing</span></div>
+    <div class="stat"><b>16</b><span>countries in one APAC marketing engine</span></div>
+    <div class="stat"><b>1B+</b><span>impressions from one paid media programme</span></div>
+    <div class="stat"><b>20M+</b><span>followers on brand pages managed</span></div>
+  </div>
 
-  <p><strong>Amit Kaushik is a Singapore-based marketing consultant and startup advisor with more than 15 years in growth and digital marketing.</strong> He helps founders and marketing leaders with digital marketing strategy, SEO and GEO, content strategy, paid media, social media and influencer marketing and expansion across Southeast Asia and Asia Pacific. Sessions are one-to-one calls focused on your business and your numbers.</p>
-  <p><a class="cta" href="https://clarity.fm/amitkaushik">Book a call on Clarity</a></p>
+  <h2>Worked with</h2>
+  <div class="logos"><span>Meta</span><span>Airwallex</span><span>FXTRADING.com</span><span>insureMO</span></div>
 
-  <h2>Consulting services</h2>
-  <h3>Digital marketing and marketing strategy</h3>
-  <p>Setting priorities, budgets and targets that link marketing to pipeline and revenue.</p>
-  <p><strong>What you get:</strong></p>
-  <ul>
+  <h2 id="services">Consulting services</h2>
+  <div class="grid wide">
+    <div class="card">
+      <h3><span class="ico"><svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></span>Digital marketing and marketing strategy</h3>
+      <p>Setting priorities, budgets and targets that link marketing to pipeline and revenue.</p>
+      <details><summary>What you get</summary>
+      <ul>
     <li>A review of your current marketing mix, spend and results</li>
     <li>Clear priorities: what to keep, cut, test and scale</li>
     <li>Budget allocation by channel and market</li>
     <li>Targets and reporting tied to pipeline quality, not lead volume</li>
     <li>A 90-day plan your team can act on</li>
-  </ul>
-  <h3>SEO and GEO</h3>
-  <p>Getting found in Google search and in AI answers from ChatGPT, Gemini, Perplexity and Google AI Overviews.</p>
-  <p><strong>What you get:</strong></p>
-  <ul>
+      </ul></details>
+    </div>
+    <div class="card">
+      <h3><span class="ico"><svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></span>SEO and GEO</h3>
+      <p>Getting found in Google search and in AI answers from ChatGPT, Gemini, Perplexity and Google AI Overviews.</p>
+      <details><summary>What you get</summary>
+      <ul>
     <li>Your current visibility in search and AI answers on the questions your buyers ask</li>
     <li>Where competitors appear and you do not, and why</li>
     <li>What is holding you back: site structure, technical issues, structured data, content gaps or weak third-party mentions</li>
     <li>A prioritised action plan, quick wins first</li>
     <li>Content drafts and page changes ready to publish</li>
-  </ul>
-  <h3>Content strategy</h3>
-  <p>Deciding what to publish, for which audience and on which channels, and measuring whether it drives pipeline.</p>
-  <p><strong>What you get:</strong></p>
-  <ul>
+      </ul></details>
+    </div>
+    <div class="card">
+      <h3><span class="ico"><svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></span>Content strategy</h3>
+      <p>Deciding what to publish, for which audience and on which channels, and measuring whether it drives pipeline.</p>
+      <details><summary>What you get</summary>
+      <ul>
     <li>Audience and buyer question mapping</li>
     <li>Content pillars and topics that support search, AI visibility and sales</li>
     <li>A publishing calendar by channel</li>
     <li>Briefs and drafts for priority pieces</li>
     <li>Measures that link content to pipeline</li>
-  </ul>
-  <h3>Paid media strategy</h3>
-  <p>Channel mix, testing and measurement across Google, Meta and LinkedIn, and scaling spend without losing efficiency.</p>
-  <p><strong>What you get:</strong></p>
-  <ul>
+      </ul></details>
+    </div>
+    <div class="card">
+      <h3><span class="ico"><svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></span>Paid media strategy</h3>
+      <p>Channel mix, testing and measurement across Google, Meta and LinkedIn, and scaling spend without losing efficiency.</p>
+      <details><summary>What you get</summary>
+      <ul>
     <li>An audit of account structure, targeting, creative and tracking</li>
     <li>Where budget is wasted and where to scale</li>
     <li>A test-and-scale plan instead of spreading budget thin</li>
     <li>Measurement and attribution fixes before you spend more</li>
     <li>Clear CPA, payback and ROAS targets by channel</li>
-  </ul>
-  <h3>Social media marketing</h3>
-  <p>Building audiences and communities on social platforms, for brands and for founders and leaders.</p>
-  <p><strong>What you get:</strong></p>
-  <ul>
+      </ul></details>
+    </div>
+    <div class="card">
+      <h3><span class="ico"><svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span>Social media marketing</h3>
+      <p>Building audiences and communities on social platforms, for brands and for founders and leaders.</p>
+      <details><summary>What you get</summary>
+      <ul>
     <li>A review of your brand and leadership profiles and what is working</li>
     <li>Platform choices and content formats by audience</li>
     <li>Content pillars, a posting rhythm and draft posts</li>
     <li>Community management: response guidelines, engagement and escalation</li>
     <li>Growth and engagement measures that matter to the business</li>
-  </ul>
-  <h3>Influencer marketing</h3>
-  <p>Working with creators and industry voices to reach new audiences and build trust.</p>
-  <p><strong>What you get:</strong></p>
-  <ul>
+      </ul></details>
+    </div>
+    <div class="card">
+      <h3><span class="ico"><svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M12 2l3 6 6 1-4.5 4.5L18 20l-6-3-6 3 1.5-6.5L3 9l6-1z"/></svg></span>Influencer marketing</h3>
+      <p>Working with creators and industry voices to reach new audiences and build trust.</p>
+      <details><summary>What you get</summary>
+      <ul>
     <li>Where influencer and creator marketing fits in your plan</li>
     <li>Creator selection criteria and a shortlist approach</li>
     <li>Briefs, formats and terms that protect your brand</li>
     <li>Measurement beyond reach: traffic, sign-ups and pipeline</li>
     <li>A pilot plan to test before you scale</li>
-  </ul>
-  <h3>Startup marketing advisory</h3>
-  <p>Go-to-market plans, first marketing hires and building a growth engine from an early stage.</p>
-  <p><strong>What you get:</strong></p>
-  <ul>
+      </ul></details>
+    </div>
+    <div class="card">
+      <h3><span class="ico"><svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M5 19c3-1 5-4 6-8l3-3 4-4-4 4-3 3c-4 1-7 3-8 6z"/><path d="M14 10l-4 4"/></svg></span>Startup marketing advisory</h3>
+      <p>Go-to-market plans, first marketing hires and building a growth engine from an early stage.</p>
+      <details><summary>What you get</summary>
+      <ul>
     <li>A go-to-market plan for your stage and budget</li>
     <li>Positioning and messaging that sales can use</li>
     <li>The first channels to test and how to judge them</li>
     <li>Your first marketing hires: roles, order and what good looks like</li>
     <li>Board and investor reporting for marketing</li>
-  </ul>
-  <h3>APAC and Southeast Asia expansion</h3>
-  <p>Choosing the next market, localising channels and proof points and running one plan across many countries.</p>
-  <p><strong>What you get:</strong></p>
-  <ul>
+      </ul></details>
+    </div>
+    <div class="card">
+      <h3><span class="ico"><svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span>APAC and Southeast Asia expansion</h3>
+      <p>Choosing the next market, localising channels and proof points and running one plan across many countries.</p>
+      <details><summary>What you get</summary>
+      <ul>
     <li>Which market to enter next and what to test first</li>
     <li>What to keep global and what to localise by country</li>
     <li>Channel, pricing and offer differences by market</li>
     <li>Measurement set up before you spend in a new country</li>
     <li>An expansion plan for your next market</li>
-  </ul>
+      </ul></details>
+    </div>
+  </div>
 
   <h2>Experience and results</h2>
   <ul>
@@ -364,22 +433,22 @@
   <p>Read more <a href="about.html">about Amit</a> or his <a href="writing.html">articles on marketing leadership and AI search</a>.</p>
 
   <h2>Ways to work together</h2>
-  <ul>
-    <li><strong>Advisory calls.</strong> One-to-one calls for a specific question or decision, booked on <a href="https://clarity.fm/amitkaushik">Clarity</a>.</li>
-    <li><strong>Fixed-scope projects.</strong> A GEO and SEO audit, a paid media review, a content or social media strategy or a market expansion plan, delivered as clear recommendations and ready-to-use drafts. Quoted on request.</li>
-    <li><strong>Ongoing startup advisory.</strong> Regular sessions with founders and marketing leads as the company grows.</li>
-  </ul>
+  <div class="grid3 wide">
+    <div class="card"><h3>Advisory calls</h3><p>One-to-one calls for a specific question or decision, booked on <a href="https://clarity.fm/amitkaushik">Clarity</a>.</p></div>
+    <div class="card"><h3>Fixed-scope projects</h3><p>A GEO and SEO audit, a paid media review, a content or social media strategy or a market expansion plan, delivered as clear recommendations and ready-to-use drafts. Quoted on request.</p></div>
+    <div class="card"><h3>Ongoing startup advisory</h3><p>Regular sessions with founders and marketing leads as the company grows.</p></div>
+  </div>
   <p>For projects and ongoing advisory, message Amit on <a href="https://www.linkedin.com/in/amitkaushik1/">LinkedIn</a>.</p>
 
   <h2>How it works</h2>
-  <ul>
-    <li>Book a time on <a href="https://clarity.fm/amitkaushik">Clarity</a>, which handles scheduling and payment.</li>
-    <li>Share your question and any context before the call.</li>
-    <li>Work through it together and leave with clear next steps.</li>
-  </ul>
-  <p><a class="cta" href="https://clarity.fm/amitkaushik">Book a call on Clarity</a></p>
+  <div class="steps wide">
+    <div class="card"><p>Book a time on <a href="https://clarity.fm/amitkaushik">Clarity</a>, which handles scheduling and payment.</p></div>
+    <div class="card"><p>Share your question and any context before the call.</p></div>
+    <div class="card"><p>Work through it together and leave with clear next steps.</p></div>
+  </div>
 
   <h2>Frequently asked questions</h2>
+  <div class="faq">
   <h3>Who is Amit Kaushik?</h3>
   <p>Amit Kaushik is a Singapore-based growth marketing leader and startup marketing advisor. He is Global Head of Growth Marketing at insureMO and was previously Chief Marketing Officer at FXTRADING.com, Global Director of Performance Marketing at Airwallex and Head of Digital Marketing, APAC at Meta.</p>
   <h3>What does Amit Kaushik consult on?</h3>
@@ -392,6 +461,13 @@
   <p>Founders, marketing leaders and investors at startups and growth-stage companies, especially B2B, fintech and SaaS businesses that are scaling across Southeast Asia, Asia Pacific, Europe or the US.</p>
   <h3>Does Amit Kaushik work with companies outside Singapore?</h3>
   <p>Yes. Calls are remote and he has run marketing across APAC, EMEA and the Americas, so he works with companies in any region.</p>
+  </div>
+
+  <div class="band wide">
+    <h3 style="margin-top:0">Have a growth question?</h3>
+    <p>Book a one-to-one call and leave with clear next steps.</p>
+    <a class="cta" href="https://clarity.fm/amitkaushik">Book a call on Clarity</a>
+  </div>
 
   <footer>Amit Kaushik, Singapore. <a href="https://www.linkedin.com/in/amitkaushik1/">LinkedIn</a> · <a href="https://clarity.fm/amitkaushik">Clarity</a> · <a href="https://sessionize.com/amit-kaushik">Sessionize</a> · <a href="https://medium.com/@amit-kaushik">Medium</a></footer>
 </main>

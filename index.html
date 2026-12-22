@@ -46,25 +46,64 @@
 </script>
 
 <style>
-  :root { --bg:#ffffff; --fg:#1a1d23; --muted:#5a6270; --accent:#0b5cad; --line:#e3e6eb; }
-  @media (prefers-color-scheme: dark) {
-    :root { --bg:#12151a; --fg:#eef0f3; --muted:#a3abb8; --accent:#6db3ff; --line:#2a2f38; }
-  }
+  :root { --bg:#f6f8fb; --card:#ffffff; --fg:#14213d; --muted:#5a6475; --accent:#0b5cad; --accent2:#f28c28; --line:#e2e7ef; --hero1:#0b2a55; --hero2:#0b5cad; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#0f141b; --card:#171e28; --fg:#eef2f7; --muted:#a3adbd; --accent:#6db3ff; --accent2:#ffa64d; --line:#263040; --hero1:#0a1f3f; --hero2:#0d3f7a; } }
   * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; }
   body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
-  main { max-width:680px; margin:0 auto; padding:56px 20px 72px; }
-  h1 { font-size:2.2rem; line-height:1.2; margin:0 0 6px; }
-  .role { color:var(--muted); margin:0 0 28px; font-size:1.05rem; }
-  h2 { font-size:1.15rem; margin:36px 0 8px; padding-top:20px; border-top:1px solid var(--line); }
-  p { margin:0 0 14px; }
   a { color:var(--accent); }
+  .topbar { background:linear-gradient(120deg,var(--hero1),var(--hero2)); color:#fff; }
+  .topbar .in { max-width:960px; margin:0 auto; padding:14px 20px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px; }
+  .brand { color:#fff; font-weight:700; text-decoration:none; font-size:1.05rem; letter-spacing:.2px; }
+  .brand span { color:var(--accent2); }
+  .topbar nav a { color:#dfe9f7; text-decoration:none; margin-left:18px; font-size:.95rem; }
+  .topbar nav a:hover, .topbar nav a.on { color:#fff; border-bottom:2px solid var(--accent2); }
+  main { max-width:960px; margin:0 auto; padding:36px 20px 64px; }
+  main > * { max-width:760px; }
+  main > .wide { max-width:none; }
+  h1 { font-size:2.1rem; line-height:1.2; margin:0 0 6px; }
+  .role { color:var(--muted); margin:0 0 24px; font-size:1.05rem; }
+  h2 { font-size:1.35rem; margin:44px 0 14px; position:relative; padding-left:14px; }
+  h2::before { content:""; position:absolute; left:0; top:.2em; bottom:.2em; width:4px; border-radius:2px; background:var(--accent2); }
+  h3 { font-size:1.05rem; margin:18px 0 4px; }
+  p { margin:0 0 14px; }
   ul { padding-left:20px; margin:0 0 14px; }
   li { margin-bottom:6px; }
-  .photo { width:140px; height:140px; border-radius:50%; object-fit:cover; float:right; margin:0 0 16px 20px; }
-  footer { margin-top:44px; color:var(--muted); font-size:.9rem; }
+  img.photo { width:140px; height:140px; border-radius:50%; object-fit:cover; border:4px solid var(--card); box-shadow:0 4px 18px rgba(11,42,85,.18); margin-bottom:16px; }
+  .cta { display:inline-block; background:var(--accent2); color:#1b1206; padding:12px 24px; border-radius:8px; text-decoration:none; font-weight:700; margin:6px 10px 14px 0; box-shadow:0 3px 10px rgba(242,140,40,.3); }
+  .cta:hover { filter:brightness(1.06); }
+  .cta.ghost { background:transparent; color:#fff; border:2px solid rgba(255,255,255,.7); box-shadow:none; }
+  .hero { background:linear-gradient(120deg,var(--hero1),var(--hero2)); color:#fff; }
+  .hero .in { max-width:960px; margin:0 auto; padding:44px 20px 52px; display:flex; gap:32px; align-items:center; flex-wrap:wrap; }
+  .hero img { width:170px; height:170px; border-radius:50%; object-fit:cover; border:4px solid rgba(255,255,255,.85); }
+  .hero .txt { flex:1; min-width:280px; }
+  .hero h1 { color:#fff; font-size:2.3rem; }
+  .hero .role { color:#cfe0f5; }
+  .hero p { color:#eef4fb; }
+  .stats { display:grid; grid-template-columns:repeat(4,1fr); gap:14px; margin:-30px 0 10px; }
+  .stat { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px; text-align:center; box-shadow:0 6px 18px rgba(11,42,85,.08); }
+  .stat b { display:block; font-size:1.7rem; color:var(--accent); line-height:1.2; }
+  .stat span { font-size:.88rem; color:var(--muted); }
+  .grid { display:grid; grid-template-columns:repeat(2,1fr); gap:16px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:20px; box-shadow:0 2px 10px rgba(11,42,85,.05); }
+  .card h3 { margin:0 0 6px; display:flex; align-items:center; gap:10px; }
+  .ico { width:36px; height:36px; flex:0 0 36px; border-radius:9px; background:rgba(11,92,173,.1); display:inline-flex; align-items:center; justify-content:center; color:var(--accent); }
+  .ico svg { width:20px; height:20px; }
+  .card p { color:var(--muted); font-size:.96rem; }
+  details summary { cursor:pointer; color:var(--accent); font-weight:600; font-size:.95rem; }
+  details ul { margin-top:8px; font-size:.95rem; }
+  .logos { display:flex; flex-wrap:wrap; gap:10px; margin:0 0 18px; }
+  .logos span { background:var(--card); border:1px solid var(--line); border-radius:999px; padding:6px 16px; font-weight:600; font-size:.95rem; }
+  .steps { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; counter-reset:s; }
+  .steps .card::before { counter-increment:s; content:counter(s); display:inline-flex; width:30px; height:30px; border-radius:50%; background:var(--accent); color:#fff; align-items:center; justify-content:center; font-weight:700; margin-bottom:8px; }
+  .band { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:26px; text-align:center; margin-top:40px; }
+  .faq h3 { margin-top:22px; }
+  footer { border-top:1px solid var(--line); margin-top:48px; padding-top:18px; color:var(--muted); font-size:.9rem; }
+  @media (max-width:720px) { .stats { grid-template-columns:repeat(2,1fr); } .grid, .steps { grid-template-columns:1fr; } .topbar nav a { margin:0 14px 0 0; } .hero h1 { font-size:1.9rem; } }
 </style>
 </head>
 <body>
+<header class="topbar"><div class="in"><a class="brand" href="index.html">Amit <span>Kaushik</span></a><nav><a href="index.html" class="on">Home</a><a href="about.html">About</a><a href="writing.html">Writing</a><a href="speaking.html">Speaking</a><a href="consulting.html">Consulting</a></nav></div></header>
 <main>
   <img class="photo" src="amit-kaushik.jpg" width="140" height="140" alt="Amit Kaushik, Global Head of Growth Marketing at insureMO, Singapore">
   <h1>Amit Kaushik</h1>
