@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Visibility Checklist: Check How ChatGPT and Google Describe Your Brand | Amit Kaushik</title>
+<meta name="description" content="A free 20-point checklist to check whether ChatGPT, Gemini, Perplexity and Google AI Overviews describe and recommend your brand correctly, and what to fix.">
+<meta name="author" content="Amit Kaushik">
+<link rel="canonical" href="https://amit-kaushik-official.github.io/ai-visibility-checklist.html">
+<meta property="og:title" content="Free AI Visibility Checklist">
+<meta property="og:description" content="A free 20-point checklist to check whether ChatGPT, Gemini, Perplexity and Google AI Overviews describe and recommend your brand correctly, and what to fix.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://amit-kaushik-official.github.io/ai-visibility-checklist.html">
+<meta property="og:image" content="https://amit-kaushik-official.github.io/amit-kaushik.jpg">
+<meta name="twitter:card" content="summary">
+<style>
+  :root { --bg:#f6f8fb; --card:#ffffff; --fg:#14213d; --muted:#5a6475; --accent:#0b5cad; --accent2:#f28c28; --line:#e2e7ef; --hero1:#0b2a55; --hero2:#0b5cad; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#0f141b; --card:#171e28; --fg:#eef2f7; --muted:#a3adbd; --accent:#6db3ff; --accent2:#ffa64d; --line:#263040; --hero1:#0a1f3f; --hero2:#0d3f7a; } }
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  a { color:var(--accent); }
+  .topbar { background:linear-gradient(120deg,var(--hero1),var(--hero2)); color:#fff; }
+  .topbar .in { max-width:960px; margin:0 auto; padding:14px 20px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px; }
+  .brand { color:#fff; font-weight:700; text-decoration:none; font-size:1.05rem; letter-spacing:.2px; }
+  .brand span { color:var(--accent2); }
+  .topbar nav a { color:#dfe9f7; text-decoration:none; margin-left:18px; font-size:.95rem; }
+  .topbar nav a:hover, .topbar nav a.on { color:#fff; border-bottom:2px solid var(--accent2); }
+  main { max-width:960px; margin:0 auto; padding:36px 20px 64px; }
+  main > * { max-width:760px; }
+  main > .wide { max-width:none; }
+  h1 { font-size:2.1rem; line-height:1.2; margin:0 0 6px; }
+  .role { color:var(--muted); margin:0 0 24px; font-size:1.05rem; }
+  h2 { font-size:1.35rem; margin:44px 0 14px; position:relative; padding-left:14px; }
+  h2::before { content:""; position:absolute; left:0; top:.2em; bottom:.2em; width:4px; border-radius:2px; background:var(--accent2); }
+  h3 { font-size:1.05rem; margin:18px 0 4px; }
+  p { margin:0 0 14px; }
+  ul { padding-left:20px; margin:0 0 14px; }
+  li { margin-bottom:6px; }
+  img.photo { width:140px; height:140px; border-radius:50%; object-fit:cover; border:4px solid var(--card); box-shadow:0 4px 18px rgba(11,42,85,.18); margin-bottom:16px; }
+  .cta { display:inline-block; background:var(--accent2); color:#1b1206; padding:12px 24px; border-radius:8px; text-decoration:none; font-weight:700; margin:6px 10px 14px 0; box-shadow:0 3px 10px rgba(242,140,40,.3); }
+  .cta:hover { filter:brightness(1.06); }
+  .cta.ghost { background:transparent; color:#fff; border:2px solid rgba(255,255,255,.7); box-shadow:none; }
+  .hero { background:linear-gradient(120deg,var(--hero1),var(--hero2)); color:#fff; }
+  .hero .in { max-width:960px; margin:0 auto; padding:44px 20px 52px; display:flex; gap:32px; align-items:center; flex-wrap:wrap; }
+  .hero img { width:170px; height:170px; border-radius:50%; object-fit:cover; border:4px solid rgba(255,255,255,.85); }
+  .hero .txt { flex:1; min-width:280px; }
+  .hero h1 { color:#fff; font-size:2.3rem; }
+  .hero .role { color:#cfe0f5; }
+  .hero p { color:#eef4fb; }
+  .stats { display:grid; grid-template-columns:repeat(4,1fr); gap:14px; margin:-30px 0 10px; }
+  .stat { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px; text-align:center; box-shadow:0 6px 18px rgba(11,42,85,.08); }
+  .stat b { display:block; font-size:1.7rem; color:var(--accent); line-height:1.2; }
+  .stat span { font-size:.88rem; color:var(--muted); }
+  .grid { display:grid; grid-template-columns:repeat(2,1fr); gap:16px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:20px; box-shadow:0 2px 10px rgba(11,42,85,.05); }
+  .card h3 { margin:0 0 6px; display:flex; align-items:center; gap:10px; }
+  .ico { width:36px; height:36px; flex:0 0 36px; border-radius:9px; background:rgba(11,92,173,.1); display:inline-flex; align-items:center; justify-content:center; color:var(--accent); }
+  .ico svg { width:20px; height:20px; }
+  .card p { color:var(--muted); font-size:.96rem; }
+  details summary { cursor:pointer; color:var(--accent); font-weight:600; font-size:.95rem; }
+  details ul { margin-top:8px; font-size:.95rem; }
+  .logos { display:flex; flex-wrap:wrap; gap:10px; margin:0 0 18px; }
+  .logos span { background:var(--card); border:1px solid var(--line); border-radius:999px; padding:6px 16px; font-weight:600; font-size:.95rem; }
+  .grid3 { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-bottom:14px; }
+  .steps { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; counter-reset:s; }
+  .steps .card::before { counter-increment:s; content:counter(s); display:inline-flex; width:30px; height:30px; border-radius:50%; background:var(--accent); color:#fff; align-items:center; justify-content:center; font-weight:700; margin-bottom:8px; }
+  .band { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:26px; text-align:center; margin-top:40px; }
+  .faq h3 { margin-top:22px; }
+  footer { border-top:1px solid var(--line); margin-top:48px; padding-top:18px; color:var(--muted); font-size:.9rem; }
+  @media (max-width:720px) { .stats { grid-template-columns:repeat(2,1fr); } .grid, .grid3, .steps { grid-template-columns:1fr; } .topbar nav a { margin:0 14px 0 0; } .hero h1 { font-size:1.9rem; } }
+  .chk { list-style:none; padding:0; }
+  .chk li { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:12px 14px 12px 46px; position:relative; margin-bottom:10px; }
+  .chk input { position:absolute; left:16px; top:16px; width:18px; height:18px; accent-color:var(--accent2); }
+  .chk li b { display:block; }
+  .chk li span { color:var(--muted); font-size:.95rem; }
+  .chk li.done { opacity:.6; }
+  .prog { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px 18px; margin:0 0 20px; }
+  .bar { height:10px; background:var(--line); border-radius:6px; overflow:hidden; margin-top:8px; }
+  .bar i { display:block; height:100%; width:0; background:var(--accent2); transition:width .3s; }
+  code.p { display:block; background:var(--card); border:1px solid var(--line); border-radius:8px; padding:10px 12px; font-size:.92rem; margin:6px 0; white-space:normal; }
+  @media print { .topbar, .hero .cta, .prog, .band { display:none; } .hero { background:none; color:#000; } .hero h1,.hero p { color:#000; } }
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "HowTo",
+   "name": "How to check your brand's AI search visibility",
+   "description": "A free 20-point checklist to check whether ChatGPT, Gemini, Perplexity and Google AI Overviews describe and recommend your brand correctly, and what to fix.",
+   "url": "https://amit-kaushik-official.github.io/ai-visibility-checklist.html",
+   "totalTime": "PT2H",
+   "step": [
+    {
+     "@type": "HowToStep",
+     "name": "Ask the main AI tools who you are",
+     "text": "Ask ChatGPT, Gemini, Perplexity and Claude, and search your brand on Google to see the AI Overview. Use a fresh chat with no history."
+    },
+    {
+     "@type": "HowToStep",
+     "name": "Use the questions buyers ask",
+     "text": "Try \"What is [brand]?\", \"What does [brand] do?\", \"Is [brand] any good?\" and \"[brand] pricing\"."
+    },
+    {
+     "@type": "HowToStep",
+     "name": "Check every fact",
+     "text": "Note anything wrong or out of date: what you sell, who you serve, location, leadership, pricing, founding date."
+    },
+    {
+     "@type": "HowToStep",
+     "name": "Watch for mix-ups",
+     "text": "Check whether AI confuses you with a company or person with a similar name. This is common and easy to miss."
+    },
+    {
+     "@type": "HowToStep",
+     "name": "Save the answers",
+     "text": "Screenshot or copy each answer with the date, so you can compare after you make changes."
+    },
+    {
+     "@type": "HowToStep",
+     "name": "List your category questions",
+     "text": "Write 10 to 20 questions a buyer asks before they know you, such as \"best [category] for [audience]\" or \"[competitor] alternatives\"."
+    },
+    {
+     "@type": "HowToStep",
+     "name": "Run them across tools",
+     "text": "Note whether you are mentioned, where you appear in the list and whether the description is positive, neutral or negative."
+    },
+    {
+     "@type": "HowToStep",
+     "name": "Benchmark two or three competitors",
+     "text": "If AI explains a competitor in one clear line and needs three vague lines for you, that is your gap."
+    },
+    {
+     "@type": "HowToStep",
+     "name": "Note the sources AI cites",
+     "text": "Perplexity, Google AI Overviews and ChatGPT search often show sources. List which sites keep coming up."
+    },
+    {
+     "@type": "HowToStep",
+     "name": "One clear description everywhere",
+     "text": "Your website, LinkedIn, directories and profiles should describe you in the same words. Conflicting descriptions confuse AI."
+    },
+    {
+     "@type": "HowToStep",
+     "name": "A page that answers the basics",
+     "text": "Make sure one page on your site clearly states who you are, what you do, for whom and where, in plain text, not only in images."
+    },
+    {
+     "@type": "HowToStep",
+     "name": "Structured data on key pages",
+     "text": "Add Organization or Person schema with sameAs links to your official profiles, plus FAQ markup where it fits."
+    },
+    {
+     "@type": "HowToStep",
+     "name": "Pages AI can read",
+     "text": "Check that robots.txt does not block AI crawlers you want, pages load without heavy scripts and key pages are indexed in Google Search Console."
+    },
+    {
+     "@type": "HowToStep",
+     "name": "Answers to buyer questions",
+     "text": "Check whether your site answers the category questions from section 2 directly. If not, that is your content gap."
+    },
+    {
+     "@type": "HowToStep",
+     "name": "Independent mentions",
+     "text": "Check whether credible third-party sites mention you: media, industry lists, review sites, partner pages and communities. AI trusts others' words more than your own."
+    },
+    {
+     "@type": "HowToStep",
+     "name": "Outdated sources",
+     "text": "Find old bios, directory listings and articles with wrong facts. Fixing one widely copied source often changes the answer fastest."
+    },
+    {
+     "@type": "HowToStep",
+     "name": "Fix the facts first",
+     "text": "Update your site, profiles and the outdated sources you found."
+    },
+    {
+     "@type": "HowToStep",
+     "name": "Publish answers to buyer questions",
+     "text": "Create or improve pages and articles that answer the category questions clearly and specifically."
+    },
+    {
+     "@type": "HowToStep",
+     "name": "Earn mentions",
+     "text": "Contribute to media, podcasts, industry lists and communities where your buyers and AI tools look."
+    },
+    {
+     "@type": "HowToStep",
+     "name": "Re-check every month",
+     "text": "Run the same questions again and compare with your saved answers. Changes often take weeks to show."
+    }
+   ],
+   "author": {
+    "@type": "Person",
+    "name": "Amit Kaushik",
+    "url": "https://amit-kaushik-official.github.io/"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://amit-kaushik-official.github.io/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "AI visibility checklist",
+     "item": "https://amit-kaushik-official.github.io/ai-visibility-checklist.html"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<header class="topbar"><div class="in"><a class="brand" href="index.html">Amit <span>Kaushik</span></a><nav><a href="index.html">Home</a><a href="about.html">About</a><a href="writing.html">Writing</a><a href="speaking.html">Speaking</a><a href="consulting.html">Consulting</a></nav></div></header>
+<section class="hero"><div class="in"><div class="txt">
+  <h1>AI visibility checklist</h1>
+  <p class="role">A free 20-point check of how ChatGPT, Gemini, Perplexity and Google AI Overviews describe and recommend your brand</p>
+  <p>More buyers now ask an AI tool before they search, click or talk to sales. If AI gets your facts wrong, leaves you out or recommends a competitor, you lose deals you never see. This checklist takes about two hours and needs no paid tools.</p>
+  <a class="cta" href="#start">Start the checklist</a><a class="cta ghost" href="javascript:window.print()">Print or save as PDF</a>
+</div></div></section>
+<main>
+  <div class="prog wide" id="start"><b>Your progress: <span id="cnt">0</span> of 20 done</b><div class="bar"><i id="bar"></i></div></div>
+
+  <h2>1. Check how AI describes you</h2>
+  <ul class="chk">
+    <li><input type="checkbox" id="c1" aria-label="Ask the main AI tools who you are"><label for="c1"><b>Ask the main AI tools who you are</b><span>Ask ChatGPT, Gemini, Perplexity and Claude, and search your brand on Google to see the AI Overview. Use a fresh chat with no history.</span></label></li>
+    <li><input type="checkbox" id="c2" aria-label="Use the questions buyers ask"><label for="c2"><b>Use the questions buyers ask</b><span>Try "What is [brand]?", "What does [brand] do?", "Is [brand] any good?" and "[brand] pricing".</span></label></li>
+    <li><input type="checkbox" id="c3" aria-label="Check every fact"><label for="c3"><b>Check every fact</b><span>Note anything wrong or out of date: what you sell, who you serve, location, leadership, pricing, founding date.</span></label></li>
+    <li><input type="checkbox" id="c4" aria-label="Watch for mix-ups"><label for="c4"><b>Watch for mix-ups</b><span>Check whether AI confuses you with a company or person with a similar name. This is common and easy to miss.</span></label></li>
+    <li><input type="checkbox" id="c5" aria-label="Save the answers"><label for="c5"><b>Save the answers</b><span>Screenshot or copy each answer with the date, so you can compare after you make changes.</span></label></li>
+  </ul>
+  <h2>2. Check whether AI recommends you</h2>
+  <ul class="chk">
+    <li><input type="checkbox" id="c6" aria-label="List your category questions"><label for="c6"><b>List your category questions</b><span>Write 10 to 20 questions a buyer asks before they know you, such as "best [category] for [audience]" or "[competitor] alternatives".</span></label></li>
+    <li><input type="checkbox" id="c7" aria-label="Run them across tools"><label for="c7"><b>Run them across tools</b><span>Note whether you are mentioned, where you appear in the list and whether the description is positive, neutral or negative.</span></label></li>
+    <li><input type="checkbox" id="c8" aria-label="Benchmark two or three competitors"><label for="c8"><b>Benchmark two or three competitors</b><span>If AI explains a competitor in one clear line and needs three vague lines for you, that is your gap.</span></label></li>
+    <li><input type="checkbox" id="c9" aria-label="Note the sources AI cites"><label for="c9"><b>Note the sources AI cites</b><span>Perplexity, Google AI Overviews and ChatGPT search often show sources. List which sites keep coming up.</span></label></li>
+  </ul>
+  <h2>3. Find what is holding you back</h2>
+  <ul class="chk">
+    <li><input type="checkbox" id="c10" aria-label="One clear description everywhere"><label for="c10"><b>One clear description everywhere</b><span>Your website, LinkedIn, directories and profiles should describe you in the same words. Conflicting descriptions confuse AI.</span></label></li>
+    <li><input type="checkbox" id="c11" aria-label="A page that answers the basics"><label for="c11"><b>A page that answers the basics</b><span>Make sure one page on your site clearly states who you are, what you do, for whom and where, in plain text, not only in images.</span></label></li>
+    <li><input type="checkbox" id="c12" aria-label="Structured data on key pages"><label for="c12"><b>Structured data on key pages</b><span>Add Organization or Person schema with sameAs links to your official profiles, plus FAQ markup where it fits.</span></label></li>
+    <li><input type="checkbox" id="c13" aria-label="Pages AI can read"><label for="c13"><b>Pages AI can read</b><span>Check that robots.txt does not block AI crawlers you want, pages load without heavy scripts and key pages are indexed in Google Search Console.</span></label></li>
+    <li><input type="checkbox" id="c14" aria-label="Answers to buyer questions"><label for="c14"><b>Answers to buyer questions</b><span>Check whether your site answers the category questions from section 2 directly. If not, that is your content gap.</span></label></li>
+    <li><input type="checkbox" id="c15" aria-label="Independent mentions"><label for="c15"><b>Independent mentions</b><span>Check whether credible third-party sites mention you: media, industry lists, review sites, partner pages and communities. AI trusts others' words more than your own.</span></label></li>
+    <li><input type="checkbox" id="c16" aria-label="Outdated sources"><label for="c16"><b>Outdated sources</b><span>Find old bios, directory listings and articles with wrong facts. Fixing one widely copied source often changes the answer fastest.</span></label></li>
+  </ul>
+  <h2>4. Fix and track</h2>
+  <ul class="chk">
+    <li><input type="checkbox" id="c17" aria-label="Fix the facts first"><label for="c17"><b>Fix the facts first</b><span>Update your site, profiles and the outdated sources you found.</span></label></li>
+    <li><input type="checkbox" id="c18" aria-label="Publish answers to buyer questions"><label for="c18"><b>Publish answers to buyer questions</b><span>Create or improve pages and articles that answer the category questions clearly and specifically.</span></label></li>
+    <li><input type="checkbox" id="c19" aria-label="Earn mentions"><label for="c19"><b>Earn mentions</b><span>Contribute to media, podcasts, industry lists and communities where your buyers and AI tools look.</span></label></li>
+    <li><input type="checkbox" id="c20" aria-label="Re-check every month"><label for="c20"><b>Re-check every month</b><span>Run the same questions again and compare with your saved answers. Changes often take weeks to show.</span></label></li>
+  </ul>
+
+  <h2>What good looks like</h2>
+  <p>AI tools describe you correctly in one clear sentence, mention you for the questions your buyers ask and cite sources you control or trust. If you are far from that, start with the facts in section 1, then the gaps in section 3.</p>
+
+  <div class="band wide">
+    <h3 style="margin-top:0">Want an expert review?</h3>
+    <p>Amit Kaushik runs AI visibility (GEO) and SEO audits: where you stand today, what is holding you back, a prioritised plan and content drafts ready to publish.</p>
+    <a class="cta" href="consulting.html">See consulting services</a>
+  </div>
+
+  <p style="margin-top:24px">Written by <a href="about.html">Amit Kaushik</a>, Singapore-based marketing consultant and startup advisor. Read more in his <a href="https://medium.com/@amit-kaushik/getting-found-in-ai-search-a-geo-and-seo-guide-for-marketers-fb021c28a6b8">GEO and SEO guide for marketers</a>. Free to share with a link back to this page.</p>
+
+  <footer>Amit Kaushik, Singapore. <a href="https://www.linkedin.com/in/amitkaushik1/">LinkedIn</a> · <a href="https://clarity.fm/amitkaushik">Clarity</a> · <a href="https://medium.com/@amit-kaushik">Medium</a></footer>
+</main>
+<script>
+(function(){var b=document.querySelectorAll('.chk input'),k='akAiChecklist',s={};
+try{s=JSON.parse(localStorage.getItem(k)||'{}')}catch(e){}
+function u(){var c=0;b.forEach(function(x){if(x.checked)c++;x.closest('li').classList.toggle('done',x.checked)});
+document.getElementById('cnt').textContent=c;document.getElementById('bar').style.width=(c/b.length*100)+'%'}
+b.forEach(function(x){if(s[x.id])x.checked=true;x.addEventListener('change',function(){s[x.id]=x.checked;try{localStorage.setItem(k,JSON.stringify(s))}catch(e){}u()})});u()})();
+</script>
+</body>
+</html>
