@@ -44,6 +44,9 @@
   .hero .txt { flex:1; min-width:280px; }
   .hero h1 { color:#fff; font-size:2.3rem; }
   .hero .role { color:#cfe0f5; }
+  .hero a:not(.cta) { color:#fff; }
+  .logos span a { text-decoration:none; }
+  .card h3 a { text-decoration:none; }
   .hero p { color:#eef4fb; }
   .stats { display:grid; grid-template-columns:repeat(4,1fr); gap:14px; margin:-30px 0 10px; }
   .stat { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px; text-align:center; box-shadow:0 6px 18px rgba(11,42,85,.08); }
@@ -59,30 +62,34 @@
   details ul { margin-top:8px; font-size:.95rem; }
   .logos { display:flex; flex-wrap:wrap; gap:10px; margin:0 0 18px; }
   .logos span { background:var(--card); border:1px solid var(--line); border-radius:999px; padding:6px 16px; font-weight:600; font-size:.95rem; }
+  .grid3 { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-bottom:14px; }
   .steps { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; counter-reset:s; }
   .steps .card::before { counter-increment:s; content:counter(s); display:inline-flex; width:30px; height:30px; border-radius:50%; background:var(--accent); color:#fff; align-items:center; justify-content:center; font-weight:700; margin-bottom:8px; }
   .band { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:26px; text-align:center; margin-top:40px; }
   .faq h3 { margin-top:22px; }
   footer { border-top:1px solid var(--line); margin-top:48px; padding-top:18px; color:var(--muted); font-size:.9rem; }
-  @media (max-width:720px) { .stats { grid-template-columns:repeat(2,1fr); } .grid, .steps { grid-template-columns:1fr; } .topbar nav a { margin:0 14px 0 0; } .hero h1 { font-size:1.9rem; } }
+  @media (max-width:720px) { .stats { grid-template-columns:repeat(2,1fr); } .grid, .grid3, .steps { grid-template-columns:1fr; } .topbar nav a { margin:0 14px 0 0; } .hero h1 { font-size:1.9rem; } }
 </style>
 </head>
 <body>
 <header class="topbar"><div class="in"><a class="brand" href="index.html">Amit <span>Kaushik</span></a><nav><a href="index.html">Home</a><a href="about.html">About</a><a href="writing.html">Writing</a><a href="speaking.html" class="on">Speaking</a><a href="consulting.html">Consulting</a></nav></div></header>
-<main>
+<section class="hero"><div class="in">
+  <div class="txt">
   <h1>Speaking</h1>
   <p class="role">Amit Kaushik, Global Head of Growth Marketing at insureMO, Singapore</p>
+  <a class="cta" href="https://sessionize.com/amit-kaushik">Speaker profile on Sessionize</a>
+  </div>
+</div></section>
+<main>
 
   <p>Amit speaks on growth marketing, performance marketing, go-to-market strategy and SEO and AI search. His full speaker profile is on <a href="https://sessionize.com/amit-kaushik">Sessionize</a>.</p>
 
-  <h2>How marketing teams can turn performance, brand and lifecycle into one growth engine</h2>
-  <p>Performance marketing, demand generation, brand and lifecycle are often run as separate teams with separate targets. This session looks at how to connect them into one growth system, with shared metrics, clear ownership and tighter links to sales and product.</p>
-
-  <h2>Getting found in AI search: what marketers should change now</h2>
-  <p>AI overviews and chat assistants now answer many questions before a user clicks a link. This session covers how these tools decide which sources to trust and what marketers can change on their own sites and profiles to be described accurately.</p>
-
-  <h2>Scaling growth marketing across APAC, Europe and the US</h2>
-  <p>Growing in several regions at once means balancing one global strategy with local channels, language and proof points. This session shares a practical framework for deciding what to centralise, what to localise and how to measure growth across regions.</p>
+  <h2>Talks</h2>
+  <div class="grid3 wide">
+    <div class="card"><h3>How marketing teams can turn performance, brand and lifecycle into one growth engine</h3><p>Performance marketing, demand generation, brand and lifecycle are often run as separate teams with separate targets. This session looks at how to connect them into one growth system, with shared metrics, clear ownership and tighter links to sales and product.</p></div>
+    <div class="card"><h3>Getting found in AI search: what marketers should change now</h3><p>AI overviews and chat assistants now answer many questions before a user clicks a link. This session covers how these tools decide which sources to trust and what marketers can change on their own sites and profiles to be described accurately.</p></div>
+    <div class="card"><h3>Scaling growth marketing across APAC, Europe and the US</h3><p>Growing in several regions at once means balancing one global strategy with local channels, language and proof points. This session shares a practical framework for deciding what to centralise, what to localise and how to measure growth across regions.</p></div>
+  </div>
 
   <h2>Invite me to speak</h2>
   <p>For events and podcasts, message me on <a href="https://www.linkedin.com/in/amitkaushik1/">LinkedIn</a> or use the contact option on my <a href="https://sessionize.com/amit-kaushik">Sessionize profile</a>. Read more <a href="about.html">about me</a> or see my <a href="writing.html">articles</a>.</p>
